@@ -1,3 +1,5 @@
+"use client";
+
 export default function AISolutions() {
   const items = [
     {
@@ -71,9 +73,8 @@ export default function AISolutions() {
   return (
     <section
       id="ai-solutions"
-      className="max-w-7xl mx-auto px-8 py-28"
+      className="max-w-7xl mx-auto px-5 md:px-8 py-16 md:py-20"
     >
-      {/* Badge */}
 
       <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-cyan-500/20 bg-white/5">
 
@@ -85,29 +86,23 @@ export default function AISolutions() {
 
       </div>
 
-      {/* Heading */}
-
-      <h2 className="mt-8 text-4xl lg:text-5xl font-bold text-white max-w-4xl leading-tight">
+      <h2 className="mt-6 text-3xl md:text-5xl font-bold text-white max-w-4xl leading-tight">
         Automation layers designed to shorten
         response time and close faster.
       </h2>
 
-      <p className="mt-5 text-slate-300 text-base max-w-3xl">
+      <p className="mt-4 text-slate-300 text-base md:text-lg max-w-3xl">
         Outcome-focused AI systems for lead generation,
         sales conversations, customer support and business growth.
       </p>
 
-      {/* Cards */}
-
-      <div className="grid lg:grid-cols-3 gap-8 mt-16">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
 
         {items.map((item) => (
           <div
             key={item.title}
-            className="rounded-3xl border border-white/10 bg-white/5 p-7 hover:border-cyan-500/30 transition"
+            className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-7 hover:border-cyan-400/30 hover:-translate-y-2 hover:shadow-[0_0_30px_rgba(34,211,238,0.15)] transition-all duration-300"
           >
-
-            {/* KPI Dashboard */}
 
             <div className="rounded-2xl border border-cyan-500/20 bg-cyan-500/10 p-4">
 
@@ -118,17 +113,17 @@ export default function AISolutions() {
                     {item.label1}
                   </p>
 
-                  <p className="text-white text-xl font-semibold mt-1">
+                  <p className="text-white text-lg md:text-xl font-semibold mt-1">
                     {item.metric1}
                   </p>
                 </div>
 
-                <div>
+                <div className="text-right">
                   <p className="text-slate-400 text-[11px]">
                     {item.label2}
                   </p>
 
-                  <p className="text-cyan-300 text-lg font-medium mt-1">
+                  <p className="text-cyan-300 text-base md:text-lg font-medium mt-1">
                     {item.metric2}
                   </p>
                 </div>
@@ -141,7 +136,7 @@ export default function AISolutions() {
                   {item.label3}
                 </p>
 
-                <p className="text-cyan-300 text-lg font-medium mt-1">
+                <p className="text-cyan-300 text-base md:text-lg font-medium mt-1">
                   {item.metric3}
                 </p>
 
@@ -149,15 +144,11 @@ export default function AISolutions() {
 
             </div>
 
-            {/* Title */}
-
-            <h3 className="mt-6 text-xl font-semibold text-white">
+            <h3 className="mt-6 text-xl md:text-2xl font-semibold text-white">
               {item.title}
             </h3>
 
-            {/* Description */}
-
-            <p className="mt-4 text-slate-300 text-sm leading-7">
+            <p className="mt-4 text-slate-300 text-sm md:text-base leading-7">
               {item.description}
             </p>
 

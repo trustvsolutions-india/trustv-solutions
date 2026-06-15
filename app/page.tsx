@@ -27,14 +27,11 @@ export default function Home() {
       />
 
       <main className="min-h-screen bg-[#021235]">
+        <Navbar onOpenAudit={() => setOpenAudit(true)} />
 
-        <Navbar
-          onOpenAudit={() => setOpenAudit(true)}
-        />
-
-        <section className="max-w-7xl mx-auto px-8 py-24">
-          <div className="grid lg:grid-cols-2 gap-20 items-center">
-            <Hero />
+        <section className="max-w-7xl mx-auto px-4 lg:px-8 py-16 lg:py-24">
+          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <Hero onOpenAudit={() => setOpenAudit(true)} />
             <Dashboard />
           </div>
         </section>
@@ -46,11 +43,8 @@ export default function Home() {
         <Projects />
         <AISolutions />
         <Process />
-
         <CTA />
-
         <Footer />
-
       </main>
     </>
   );
